@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hey, I'm StormCarter 🎲
 
-<!--
-**StormCarter/StormCarter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Graphics programmer · speaks Romanian
 
-Here are some ideas to get you started:
+> Hello there, I'm a data scientist. Coding in TypeScript & React. Conversational Polish. 📷
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Daily drivers:** `HTML & CSS` · `Rust & Linux` · `Julia` · `Python, Go & Rust` · `Scala` · `OCaml` · `C++`
+
+### These days
+
+- 🧪 Exploring type systems
+- 🔨 Building a weekend experiment
+- 📚 Learning C and C
+
+### Languages
+
+- Native Danish, conversational Finnish
+
+### Quick intro
+
+- 📍 Based in Turin, Italy
+- 🌱 Learning Korean and French
+- 💬 Ask me about developer tooling
+- 🔭 Currently building a parser for an obscure format
+
+### On my radar
+
+- APIs
+- open source
+
+_Cheers!_
